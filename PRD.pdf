@@ -1,0 +1,122 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Count 2 /Kids [5 0 R 7 0 R] >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica /Encoding /WinAnsiEncoding >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold /Encoding /WinAnsiEncoding >>
+endobj
+5 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 6 0 R >>
+endobj
+6 0 obj
+<< /Length 4343 >>
+stream
+0.06 0.12 0.22 rg 0 754 595 88 re f
+0.05 0.64 0.77 rg 0 750 595 4 re f
+1 1 1 rg BT /F2 25 Tf 1 0 0 1 44 802 Tm (NexSQL V39) Tj ET
+0.73 0.89 0.95 rg BT /F1 12 Tf 1 0 0 1 45 777 Tm (PRD | Documento do produto) Tj ET
+0.04 0.32 0.45 rg BT /F2 13 Tf 1 0 0 1 44 722 Tm (01. Identidade e vis\343o) Tj ET
+0.12 0.18 0.25 rg BT /F1 10.8 Tf 1 0 0 1 44 703 Tm (NexSQL \351 um software desktop Windows de engenharia e investiga\347\343o de dados, desenvolvido) Tj ET
+0.12 0.18 0.25 rg BT /F1 10.8 Tf 1 0 0 1 44 689 Tm (por Douglas Corr\352a Cavasso. O NexSQL AI \351 seu assistente especializado externo,) Tj ET
+0.12 0.18 0.25 rg BT /F1 10.8 Tf 1 0 0 1 44 675 Tm (configurado no Google NotebookLM. Ambos utilizam portugu\352s brasileiro. A vers\343o V39 est\341) Tj ET
+0.12 0.18 0.25 rg BT /F1 10.8 Tf 1 0 0 1 44 661 Tm (em desenvolvimento incremental.) Tj ET
+0.04 0.32 0.45 rg BT /F2 13 Tf 1 0 0 1 44 634 Tm (02. Problema, p\372blico e proposta de valor) Tj ET
+0.12 0.18 0.25 rg BT /F1 10.8 Tf 1 0 0 1 44 615 Tm (Consultas complexas, resultados divergentes, JOINs que multiplicam linhas e esquemas) Tj ET
+0.12 0.18 0.25 rg BT /F1 10.8 Tf 1 0 0 1 44 601 Tm (pouco documentados geram retrabalho. O NexSQL re\372ne organiza\347\343o, explica\347\343o, diagn\363stico) Tj ET
+0.12 0.18 0.25 rg BT /F1 10.8 Tf 1 0 0 1 44 587 Tm (e registro de evid\352ncias para reduzir esse esfor\347o e apoiar decis\365es. Destina-se a) Tj ET
+0.12 0.18 0.25 rg BT /F1 10.8 Tf 1 0 0 1 44 573 Tm (programadores, analistas de dados/BI, profissionais de suporte, DBAs e estudantes. Seu) Tj ET
+0.12 0.18 0.25 rg BT /F1 10.8 Tf 1 0 0 1 44 559 Tm (diferencial \351 a investiga\347\343o estruturada com mem\363ria por cliente e ambiente e) Tj ET
+0.12 0.18 0.25 rg BT /F1 10.8 Tf 1 0 0 1 44 545 Tm (aprendizado por valida\347\343o humana de regras.) Tj ET
+0.04 0.32 0.45 rg BT /F2 13 Tf 1 0 0 1 44 518 Tm (03. MVP e funcionalidades dispon\355veis) Tj ET
+0.12 0.18 0.25 rg BT /F1 10.8 Tf 1 0 0 1 44 499 Tm (Organizador de SELECT: formata SQL e c\363digo concatenado com verifica\347\343o l\351xica e pr\351via,) Tj ET
+0.12 0.18 0.25 rg BT /F1 10.8 Tf 1 0 0 1 44 485 Tm (sem executar. An\341lise r\341pida e Investigar: examinam retornos tabulares, contagens,) Tj ET
+0.12 0.18 0.25 rg BT /F1 10.8 Tf 1 0 0 1 44 471 Tm (duplicatas, chaves, nulos e zeros. Causa raiz: decomp\365e filtros e JOINs, prop\365e) Tj ET
+0.12 0.18 0.25 rg BT /F1 10.8 Tf 1 0 0 1 44 457 Tm (consultas de confer\352ncia e compara contagens por est\341gio. Esquema e engenharia reversa:) Tj ET
+0.12 0.18 0.25 rg BT /F1 10.8 Tf 1 0 0 1 44 443 Tm (interpretam DDL e rela\347\365es informadas. SQL para Portugu\352s: explica l\363gica e riscos;) Tj ET
+0.12 0.18 0.25 rg BT /F1 10.8 Tf 1 0 0 1 44 429 Tm (Portugu\352s para SQL: gera candidatos conforme cat\341logo e gram\341tica suportada. SQL para) Tj ET
+0.12 0.18 0.25 rg BT /F1 10.8 Tf 1 0 0 1 44 415 Tm (SQL: converte subconjuntos de dialetos; Valida\347\343o de tradu\347\365es compara retornos) Tj ET
+0.12 0.18 0.25 rg BT /F1 10.8 Tf 1 0 0 1 44 401 Tm (fornecidos. Casos e mem\363ria, gloss\341rio, regras de neg\363cio e receitas registram) Tj ET
+0.12 0.18 0.25 rg BT /F1 10.8 Tf 1 0 0 1 44 387 Tm (conhecimento aprovado no contexto correto. Planilhas e JSON permitem analisar e) Tj ET
+0.12 0.18 0.25 rg BT /F1 10.8 Tf 1 0 0 1 44 373 Tm (transformar dados locais.) Tj ET
+0.04 0.32 0.45 rg BT /F2 13 Tf 1 0 0 1 44 346 Tm (04. Educa\347\343o e suporte) Tj ET
+0.12 0.18 0.25 rg BT /F1 10.8 Tf 1 0 0 1 44 327 Tm (A V39 reativa Aula: 14 n\355veis, exerc\355cios, XP, estrelas, revis\343o e desafios. A simula\347\343o) Tj ET
+0.12 0.18 0.25 rg BT /F1 10.8 Tf 1 0 0 1 44 313 Tm (local usa tabelas fict\355cias e subconjuntos de SQL Server/MySQL, sem banco real. A) Tj ET
+0.12 0.18 0.25 rg BT /F1 10.8 Tf 1 0 0 1 44 299 Tm (explica\347\343o profissional \351 est\341tica. O tutorial tem seis passos; F1 abre a orienta\347\343o. A) Tj ET
+0.12 0.18 0.25 rg BT /F1 10.8 Tf 1 0 0 1 44 285 Tm (central de conhecimento tem pesquisa, FAQ, documenta\347\343o e calculadoras de indicadores) Tj ET
+0.12 0.18 0.25 rg BT /F1 10.8 Tf 1 0 0 1 44 271 Tm (preenchidas manualmente.) Tj ET
+0.82 0.86 0.9 RG 44 49 m 551 49 l S
+0.32 0.40 0.49 rg BT /F1 9 Tf 1 0 0 1 44 32 Tm (Douglas Corr\352a Cavasso | Dezembro de 2026) Tj ET
+0.32 0.40 0.49 rg BT /F1 9 Tf 1 0 0 1 510 32 Tm (1 / 2) Tj ET
+endstream
+endobj
+7 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 8 0 R >>
+endobj
+8 0 obj
+<< /Length 5039 >>
+stream
+0.06 0.12 0.22 rg 0 754 595 88 re f
+0.05 0.64 0.77 rg 0 750 595 4 re f
+1 1 1 rg BT /F2 25 Tf 1 0 0 1 44 802 Tm (NexSQL V39) Tj ET
+0.73 0.89 0.95 rg BT /F1 12 Tf 1 0 0 1 45 777 Tm (PRD | Documento do produto) Tj ET
+0.04 0.32 0.45 rg BT /F2 13 Tf 1 0 0 1 44 722 Tm (05. Instala\347\343o e utiliza\347\343o) Tj ET
+0.12 0.18 0.25 rg BT /F1 10.8 Tf 1 0 0 1 44 703 Tm (No Windows 10/11, extraia integralmente o pacote, preserve a pasta APP e execute) Tj ET
+0.12 0.18 0.25 rg BT /F1 10.8 Tf 1 0 0 1 44 689 Tm (INICIAR.bat. Requer Python 3.11 ou superior e Edge WebView2; a primeira execu\347\343o pode) Tj ET
+0.12 0.18 0.25 rg BT /F1 10.8 Tf 1 0 0 1 44 675 Tm (baixar depend\352ncias. Em caso de erro, consulte %LOCALAPPDATA%\\NexSQL\\instalacao.log. A) Tj ET
+0.12 0.18 0.25 rg BT /F1 10.8 Tf 1 0 0 1 44 661 Tm (homologa\347\343o nativa Windows est\341 pendente.) Tj ET
+0.04 0.32 0.45 rg BT /F2 13 Tf 1 0 0 1 44 634 Tm (06. Fluxo investigativo e exemplo documentado) Tj ET
+0.12 0.18 0.25 rg BT /F1 10.8 Tf 1 0 0 1 44 615 Tm (Defina cliente, ambiente, objetivo, chave e resultado esperado. Organize e interprete o) Tj ET
+0.12 0.18 0.25 rg BT /F1 10.8 Tf 1 0 0 1 44 601 Tm (SQL; obtenha retornos por execu\347\343o externa autorizada de consultas de leitura; importe) Tj ET
+0.12 0.18 0.25 rg BT /F1 10.8 Tf 1 0 0 1 44 587 Tm (os dados e compare evid\352ncias. Investigue filtros e cardinalidade; formule hip\363teses,) Tj ET
+0.12 0.18 0.25 rg BT /F1 10.8 Tf 1 0 0 1 44 573 Tm (valide-as e registre conclus\365es. Exemplo fict\355cio: 130 linhas para 100 clientes) Tj ET
+0.12 0.18 0.25 rg BT /F1 10.8 Tf 1 0 0 1 44 559 Tm (distintos em homologa\347\343o. Compare contagens por JOIN, confira se o hist\363rico de status) Tj ET
+0.12 0.18 0.25 rg BT /F1 10.8 Tf 1 0 0 1 44 545 Tm (multiplica linhas e valide a regra de status vigente com o respons\341vel. Restrinja o m\352s) Tj ET
+0.12 0.18 0.25 rg BT /F1 10.8 Tf 1 0 0 1 44 531 Tm (por in\355cio inclusivo e fim exclusivo. Compare chaves, valores e cardinalidade ap\363s o) Tj ET
+0.12 0.18 0.25 rg BT /F1 10.8 Tf 1 0 0 1 44 517 Tm (ajuste. N\343o trate a diferen\347a como prova de uma causa nem a corre\347\343o como equival\352ncia) Tj ET
+0.12 0.18 0.25 rg BT /F1 10.8 Tf 1 0 0 1 44 503 Tm (universal.) Tj ET
+0.04 0.32 0.45 rg BT /F2 13 Tf 1 0 0 1 44 476 Tm (07. Arquitetura, seguran\347a e limites) Tj ET
+0.12 0.18 0.25 rg BT /F1 10.8 Tf 1 0 0 1 44 457 Tm (Interface HTML/CSS/JavaScript, Python/HTTP local em loopback, pywebview e armazenamento) Tj ET
+0.12 0.18 0.25 rg BT /F1 10.8 Tf 1 0 0 1 44 443 Tm (local. O modo manual bloqueia execu\347\343o de SQL e conex\365es externas pelo aplicativo. O) Tj ET
+0.12 0.18 0.25 rg BT /F1 10.8 Tf 1 0 0 1 44 429 Tm (cofre opcional n\343o protege todos os arquivos. N\343o compartilhe credenciais, dados) Tj ET
+0.12 0.18 0.25 rg BT /F1 10.8 Tf 1 0 0 1 44 415 Tm (pessoais ou informa\347\365es confidenciais no NotebookLM; use dados fict\355cios ou) Tj ET
+0.12 0.18 0.25 rg BT /F1 10.8 Tf 1 0 0 1 44 401 Tm (anonimizados. O NexSQL n\343o \351 compilador SQL completo; convers\365es e hip\363teses exigem) Tj ET
+0.12 0.18 0.25 rg BT /F1 10.8 Tf 1 0 0 1 44 387 Tm (revis\343o. N\343o possui LLM integrado nem integra\347\343o autom\341tica com NotebookLM. N\343o h\341) Tj ET
+0.12 0.18 0.25 rg BT /F1 10.8 Tf 1 0 0 1 44 373 Tm (certifica\347\343o Microsoft ou integra\347\343o oficial Oracle documentada.) Tj ET
+0.04 0.32 0.45 rg BT /F2 13 Tf 1 0 0 1 44 346 Tm (08. Neg\363cio, indicadores e evolu\347\343o) Tj ET
+0.12 0.18 0.25 rg BT /F1 10.8 Tf 1 0 0 1 44 327 Tm (N\343o h\341 pre\347o oficial, cobran\347a ou assinatura ativa. Licenciamento por equipe e suporte) Tj ET
+0.12 0.18 0.25 rg BT /F1 10.8 Tf 1 0 0 1 44 313 Tm (s\343o propostas. KPIs propostos: tempo economizado, precis\343o das respostas, resolu\347\343o de) Tj ET
+0.12 0.18 0.25 rg BT /F1 10.8 Tf 1 0 0 1 44 299 Tm (d\372vidas, sucesso de tarefas e regress\365es; n\343o h\341 ganhos de campo comprovados. Roadmap:) Tj ET
+0.12 0.18 0.25 rg BT /F1 10.8 Tf 1 0 0 1 44 285 Tm (homologa\347\343o Windows, seguran\347a, acessibilidade, cobertura de dialetos e piloto) Tj ET
+0.12 0.18 0.25 rg BT /F1 10.8 Tf 1 0 0 1 44 271 Tm (comercial.) Tj ET
+0.04 0.32 0.45 rg BT /F2 13 Tf 1 0 0 1 44 244 Tm (09. Base do assistente e contato) Tj ET
+0.12 0.18 0.25 rg BT /F1 10.8 Tf 1 0 0 1 44 225 Tm (NexSQL AI orienta exclusivamente sobre este documento, ensina com seus exemplos e) Tj ET
+0.12 0.18 0.25 rg BT /F1 10.8 Tf 1 0 0 1 44 211 Tm (reconhece lacunas. Canal de encaminhamento definido para este desafio:) Tj ET
+0.12 0.18 0.25 rg BT /F1 10.8 Tf 1 0 0 1 44 197 Tm (exemplo@exemplo.com \(endere\347o ilustrativo do enunciado\). Fonte: documenta\347\343o oficial) Tj ET
+0.12 0.18 0.25 rg BT /F1 10.8 Tf 1 0 0 1 44 183 Tm (NexSQL V38 e atualiza\347\343o V39, consolidadas nesta edi\347\343o acad\352mica.) Tj ET
+0.82 0.86 0.9 RG 44 49 m 551 49 l S
+0.32 0.40 0.49 rg BT /F1 9 Tf 1 0 0 1 44 32 Tm (Douglas Corr\352a Cavasso | Dezembro de 2026) Tj ET
+0.32 0.40 0.49 rg BT /F1 9 Tf 1 0 0 1 510 32 Tm (2 / 2) Tj ET
+endstream
+endobj
+xref
+0 9
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000121 00000 n 
+0000000218 00000 n 
+0000000320 00000 n 
+0000000456 00000 n 
+0000004850 00000 n 
+0000004986 00000 n 
+trailer
+<< /Size 9 /Root 1 0 R >>
+startxref
+10076
+%%EOF
